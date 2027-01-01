@@ -1,1 +1,13 @@
-{"versionCode":7,"versionName":"0.7","apk":"app-7.apk","sha256":"32510446940f679f0b53b4fb8da6c83baa6cb69203e890c29e114913c312b421","code":{"shell":2,"versionCode":7,"versionName":"0.7","file":"code-7.jar","signature":"UoOkSFYgpyQH0YlObkPsqI5l4SgB9tVHu4yS0fy7g4kW8rwqGok5t8Pykk6Ejy21RRgumKR+XcQz6dswgLVwZrYOkpvlGLeJwLB1SiLVKs3uVnA2vcFIfXRUDT140noxUJMC2EtPiY+dUBKYkm/pJV1XJjcf9dQuqaPTNo6GinCZxz1AxhWR7TlPFpsdIRIIXr9QBRXhi1ch1GA1yAdYieLhorD8tqM/q1nOVaU3OugkcJmnz2JdmyEsevQHtJC9cgQu6UsB/BtQsmn6xYjb1G/HdR39Bk0jeTzf0QKhhpi3LVLLwXYl0aamanpSw+mfzSQFmXD96v+92BNq6yXqRA=="}}
+{
+  "versionCode": 8,
+  "versionName": "0.8",
+  "apk": "app-8.apk",
+  "sha256": "9e80403f2b942db06ba72cb52cbf194484f2eb3e5292e1ed961782c3577237b9",
+  "code": {
+    "shell": 2,
+    "versionCode": 8,
+    "versionName": "0.8",
+    "file": "code-8.jar",
+    "signature": "qf4jwnI306z/zRT+4xEXwoi5bTjQNVwxkJa2dcfyI6D+IizNwDP6t2kaee+iMQyoeysad9l/kVmskBEIuvAC++TnKoBczJpXtJj8bCJ2/l3V1pc0tTyeOWJa8wG5GNN4pgONU5XwYVmnHsgT4h3eORRr78tw5Dmpmzpsvfx31WXJC5gR8kmdceI3ZzQLRgVAOnqzb2nTbAdJ9kFEf04U+OLeuB2WQTxZKDQO2CNXEIb7E9KIpGSWz/u7eMGQwLH0SbFAKa7O7zwknZ8fsp/4x5sVZb2oJWFfql4JqqPSE14fxlfrmSZRw5SH1nf8o+5mOqPwuFdNGoN/hImCCCr27g=="
+  }
+}
