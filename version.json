@@ -1,13 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "apk": "app-9.apk",
-  "sha256": "c0353675edeaa56f03fc2b1668c7bcfaa0a097a3e006d40343b7d91ef21ee683",
+  "versionCode": 10,
+  "versionName": "0.10",
+  "apk": "app-10.apk",
+  "sha256": "3fd600f0993603596052d33696543c2159b8a1f8088702a89b59f2ba497010b2",
   "code": {
     "shell": 2,
-    "versionCode": 9,
-    "versionName": "0.9",
-    "file": "code-9.jar",
-    "signature": "d3qqCV/50s5tPZbyfKuCcl1YrGgyCbmoG6JzMGkwIFVFGEqf+K1S1emL12bYD/GJlx50uooHTbLthsHqhKBtPHE6vw5B+pA5PhCM19g7GDGEB9m7htP2DbnUJo2Fky6+3ZN67jtb1BMV/+CyMAbqdeH4JVaNVtzG3zQELF1xYRcFi5krVe8EDtuf+zEgC8wEmbOSYF+pPPnLJ71GlDEZUCYOc+aHG0ERIDosPE4rpmujpI6x7ST2UNrXGw/KVNS9QayG3cRZTXml/ZvLHAaJWbWNZWGJXgJtF2jjvZ+lCAPAKCS4hV1d+J6YfDzKYKodjRli2Gi2siAlZ9J8fI5D5Q=="
+    "versionCode": 10,
+    "versionName": "0.10",
+    "file": "code-10.jar",
+    "signature": "NzDvQU3+7wtZrNVtYUkBal3vgJohjndnGBoSATg2mk3SvYkAD2I0TAcZMg32MrU5Aly5KCfNlmNIMr5c4GdvpT/Mqoz38GUFSKcFg2xVwOoYw2DJVgkeGhmX6fF7ROXwuwVxCYUPUY0kl6iLBnPpT6VLZz2TMk85UhZAxfcBaWlV3U1m9AuZKRmQG1K4liyV0PPQEDIADHebliYrSmXVEo8ROx8vMk6o2ze0v4MhXaVjSE1XAoowcpO9v/EcG8b2mAnWUhyBbE7u1rvvk+4BYY+nk79qpvRBQA9Ms3hu1NSlx4H2lj8uL9tQGUcBxTckyRWuGdTTnsXx1jFIwIcIHw=="
   }
 }
