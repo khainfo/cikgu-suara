@@ -1,13 +1,13 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "apk": "app-11.apk",
-  "sha256": "30c196387be0b34783a48b8509cc281162c5de310f0d169f572cb34ecdf80a05",
+  "versionCode": 12,
+  "versionName": "0.12",
+  "apk": "app-12.apk",
+  "sha256": "ab6771cc38295f0f518a944d33271128853681d520a4e5dfba25d1040592b1bc",
   "code": {
     "shell": 2,
-    "versionCode": 11,
-    "versionName": "0.11",
-    "file": "code-11.jar",
-    "signature": "qQ/6VXU4FVc/m+OJ/Vbc3Pvg0uYVp3G/pekX9r3GnQMxu8+Y1wEnTMhvbZuPUuTIgcC5+5XNIaVE6r9NwztENgPjrrC/Tek4Fz6+bMN9ljbjAYBC/JLYLUzsxAfI6eIuITjc7J50MSjAvbd7TvqpO4Pde6jmCmOjIX9oLCBVkcWzqXelcfUkrg8REayAXR/K+StklwKXNq5WusQpn6SIcukRhNzlwUbT8x1Z+69GgtTmDprk9/1Cr6lFNibARK/AoS49EwJHPRGzxgwWBZ8EFQWPTFUjpWCiwbfIqr6sBXByqEfKQ6kK53bNYD5s6inhZr+wKX5babYwBr5nIedW9Q=="
+    "versionCode": 12,
+    "versionName": "0.12",
+    "file": "code-12.jar",
+    "signature": "O8lCj4/+CuRhYm8BYR7lY7nhWTI5w7ELdIEq6lL+7XRLWh9jGMNuoEwRmf/cSriMoAQE2e4XNoO6BDWTdGIzgYObFgG96PKC0oR963MWN1dYsK5Q7INxbY3hLbE+QzUa0zRJjz58VtkpPmcwGg2iKr2uwW/bEDs0DqpBQo1iISVdyNhAIHQYLrwmRysWK6PDtfLK9iMGwdq/Nzz3s0Pq+h79KQfjUvmlL4vZqUjIY6wvDY35yMaWBZsVGS6H6MxUnmBqbxAvec4zdaqVja+crCAdhoO7XF1A/CkK5HUGEUkUpFA8z254X5JvmuIpzZKxveF1MrTWGUmLftand08haQ=="
   }
 }
